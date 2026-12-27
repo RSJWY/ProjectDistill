@@ -20,7 +20,8 @@
 		},
 		{
 			"Name": "AdvancedLoggingSystem",
-			"Enabled": true
+			"Enabled": true,
+			"MarketplaceURL": "https://fab.com/s/64efe02d3f99"
 		},
 		{
 			"Name": "ProjectDistillPlugins",

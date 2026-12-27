@@ -2,7 +2,7 @@
 	"FileVersion": 3,
 	"Version": 170,
 	"VersionName": "1.7",
-	"EngineVersion": "5.2.0",
+	"EngineVersion": "5.9.0",
 	"FriendlyName": "Advanced Logging System",
 	"Description": "Enhanced PrintString Node, C++ Debug Macros, Property Inspector, Logs Viewer, Blackboard Logging & Batch Print Manager",
 	"Category": "Debugging",
