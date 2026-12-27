@@ -41,6 +41,8 @@ cd ProjectDistill
 
 ## 自动化测试
 
+场景切换的交互测试地图为 `Content/Tests/SceneTransition/Transition_A`。普通 **Play（PIE）** 使用视口加载页，**Standalone Game** 使用 MoviePlayer 加载画面。自动化用例 `ProjectDistill.SceneTransition.PIE` 验证编辑器中的实际加载控件，`ProjectDistill.SceneTransition.RoundTrip` 在真实游戏世界执行 A → B → A；运行命令与覆盖范围见 [场景切换测试](Tests/SceneTransition/README.md)。封装位于插件，测试代码、地图和 HUD 位于本项目。
+
 构建并打开编辑器后，在 **Output Log** 的命令输入框执行以下命令，运行游戏线程调度的自动化测试。
 
 ```text
