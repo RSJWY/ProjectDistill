@@ -2,6 +2,15 @@
 
 ProjectDistill 是一个面向 Windows 的 Unreal Engine 5.9 C++ 工程，用于集成和验证可复用的运行时工具。项目提供配置读写、窗口操作、纹理与二维码生成、游戏线程调度，以及蓝图和 C++ 调试日志。
 
+## 文档
+
+完整的使用说明与专题指南请查阅 **[ProjectDistill Wiki](Wiki/README.md)**：
+
+- [快速开始与仓库结构](Wiki/GettingStarted.md)：环境、子模块、编译运行、模块依赖与热更新接入说明。
+- [运行时配置与散文件打包](Wiki/RuntimeConfiguration.md)：`.ini` 读写、批量落盘与打包后可编辑配置。
+- [游戏线程任务调度](Wiki/GameThreadExecution.md)：跨线程回调、弱引用上下文、批量执行与线程安全边界。
+- [窗口、通用与网络工具](Wiki/WindowAndCommonUtilities.md)、[二维码生成](Wiki/QRCodeGeneration.md)、[日志、调试与自动化测试](Wiki/LoggingAndTesting.md)：各工具类的行为边界和排错方法。
+
 ## 环境要求
 
 - Windows 64 位。
