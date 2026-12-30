@@ -64,7 +64,6 @@ xcuserdata/
 *.lai
 *.a
 *.lib
-!/Plugins/ProjectDistillPlugins/Source/ThirdParty/ZXing/lib/Win64/ZXing.lib
 *.dll
 *.so
 *.dylib

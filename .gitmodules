@@ -2,3 +2,7 @@
 	path = Plugins/HotUpdatePlugin
 	url = https://github.com/RSJWY/UnrealHotUpdatePlugins.git
 	branch = main
+[submodule "Plugins/UnrealProjectDistillPlugin"]
+	path = Plugins/UnrealProjectDistillPlugin
+	url = https://github.com/RSJWY/UnrealProjectDistillPlugin.git
+	branch = main
